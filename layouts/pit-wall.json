@@ -104,9 +104,9 @@
           "id": "track",
           "type": "block",
           "size": {
-            "px": 150
+            "px": 140
           },
-          "min": 130,
+          "min": 136,
           "max": 260,
           "content": {
             "mod": "pit-wall"
